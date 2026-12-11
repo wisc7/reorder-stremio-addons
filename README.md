@@ -12,6 +12,8 @@ A lightweight, local Python CLI script to **reorder your Stremio addons** safely
 * [`curl_cffi`](https://pypi.org) (used to match standard browser TLS signatures when communicating with the Stremio API)
 
 ## Installation & Setup
+run exe from: https://github.com/wisc7/reorder-stremio-addons/releases/tag/v1.0.0
+OR build:
 
 1. Clone or download this repository:
    ```bash
